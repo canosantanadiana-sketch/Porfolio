@@ -283,3 +283,7 @@ footer b{color:var(--txt)}
   .about-card{position:static}
   .hero-stats{gap:1.8rem}
 }
+
+/* ============ INSIGNIAS CON IMAGEN ============ */
+.cert-badge.con-img{width:90px;height:90px;background:none;border:none}
+.cert-badge.con-img img{width:100%;height:100%;object-fit:contain}
